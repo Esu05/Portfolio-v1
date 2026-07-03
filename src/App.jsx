@@ -1,7 +1,7 @@
 import { BrowserRouter } from 'react-router-dom';
 import { ThemeProvider } from './context/ThemeContext';
 import { ModalProvider } from './context/ModalContext';
-import NavBar from './components/NavBar';
+import NavBar from './components/Navbar';
 import Hero from './components/Hero';
 import Footer from './components/Footer';
 import AboutModal from './components/modals/AboutModal';
