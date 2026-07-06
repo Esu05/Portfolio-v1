@@ -3,13 +3,13 @@ import Modal from '../Modal';
 import { useTheme } from '../../context/ThemeContext';
 import { FaGithub, FaExternalLinkAlt } from 'react-icons/fa';
 import { SiReact, SiNodedotjs, SiMongodb, SiNextdotjs, SiTypescript, SiSupabase, SiFastapi, SiTensorflow, SiTailwindcss } from 'react-icons/si'
-import neurostageImg from '../../assets/projects/neurostage.png';
+import neurostageImg from '../../assets/projects/neurostage.webp';
 import studylensImg from '../../assets/projects/studylens.png';
 import growtrackImg from '../../assets/projects/growtrack.png';
-import quickstayImg from '../../assets/projects/quickstay.png';
-import bumblebeeImg from '../../assets/projects/bumblebee.png';
-import parallaxImg from '../../assets/projects/parallax.png';
-import tributeImg from '../../assets/projects/tribute.png';
+import quickstayImg from '../../assets/projects/quickstay.webp';
+import bumblebeeImg from '../../assets/projects/bumblebee.webp';
+import parallaxImg from '../../assets/projects/parallax.webp';
+import tributeImg from '../../assets/projects/tribute.webp';
 
 
 const techIcons = {
