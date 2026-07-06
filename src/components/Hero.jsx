@@ -1,8 +1,8 @@
 import { motion, AnimatePresence } from 'framer-motion';
 import { useTheme } from '../context/ThemeContext';
 import { useModal } from '../context/ModalContext';
-import bgLight from '../assets/bg-light.png';
-import bgDark from '../assets/bg-dark.png';
+import bgLight from '../assets/bg-light.webp';
+import bgDark from '../assets/bg-dark.webp';
 
 const Hero = () => {
   const { playSound, theme } = useTheme();
