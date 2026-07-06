@@ -183,7 +183,7 @@ const Hero = () => {
               padding: "12px 28px",
               borderRadius: "999px",
               border: "none",
-              background: isDark ? "#f472b6" : "#be185d",
+              background: isDark ? "#be185d" : "#be185d",
               color: "#fff",
               fontSize: "14px",
               fontWeight: 600,
