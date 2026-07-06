@@ -24,7 +24,7 @@ export const ThemeProvider = ({ children }) => {
 
   const playSound = (soundFile) => {
     const audio = new Audio(`/sounds/${soundFile}`);
-    audio.volume = 0.2;
+    audio.volume = 0.1;
     audio.play().catch(() => {});
   };
 
@@ -53,6 +53,7 @@ export const ThemeProvider = ({ children }) => {
   <AnimatePresence>
     {theme === 'dark' && (
       <motion.div
+        key="dark-ripple"
         initial={{ clipPath: 'circle(0% at calc(100% - 4rem) 3rem)' }}
         animate={{ clipPath: 'circle(150% at calc(100% - 4rem) 3rem)' }}
         exit={{ clipPath: 'circle(0% at calc(100% - 4rem) 3rem)' }}
